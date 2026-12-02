@@ -1,0 +1,18 @@
+{
+  "name": "PlanServis24/7",
+  "short_name": "PlanServis",
+  "description": "Terenski servis, radni nalozi i tehničari — uvek pod kontrolom.",
+  "start_url": "/app/terenski",
+  "display": "standalone",
+  "background_color": "#f6f8fb",
+  "theme_color": "#0b2239",
+  "lang": "sr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
